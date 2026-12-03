@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fwlr"
+version = "1.0.0"
+description = "Firing-weighted Learning Rate: a drop-in PyTorch optimizer that fights catastrophic forgetting by scaling every weight's learning rate individually from how much each weight has fired"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Konstantin Surmin" }]
+requires-python = ">=3.9"
+dependencies = ["torch>=2.0", "torchvision", "numpy", "matplotlib"]
+
+[project.urls]
+Homepage = "https://github.com/konstantinsurmin/fwlr"

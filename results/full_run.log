@@ -1,0 +1,12 @@
+torch 2.15.0+cpu | threads 2 | epochs/task 3 | smoke False
+datasets ready in 1.1s
+[sgd] A:0.9712 -> A after B:0.2480 (retention 0.255) | B:0.8561 | ms/step A:2.17 B:2.47
+[adam] A:0.9710 -> A after B:0.3246 (retention 0.334) | B:0.8687 | ms/step A:2.91 B:3.30
+[fwlr_snap_k10] A:0.9712 -> A after B:0.8951 (retention 0.922) | B:0.8598 | ms/step A:2.76 B:2.64
+[fwlr_snap_k30] A:0.9712 -> A after B:0.9080 (retention 0.935) | B:0.8578 | ms/step A:2.73 B:3.14
+[fwlr_live_k10] A:0.9470 -> A after B:0.5277 (retention 0.557) | B:0.8609 | ms/step A:7.17 B:7.74
+[fwlr_live_abs_k10_s1] A:0.9677 -> A after B:0.7924 (retention 0.819) | B:0.8551 | ms/step A:6.99 B:7.08
+[fwlr_live_abs_fade_k10_s1] A:0.9678 -> A after B:0.7584 (retention 0.784) | B:0.8558 | ms/step A:6.35 B:6.32
+[fwlr_adam_snap_k10] A:0.9710 -> A after B:0.8257 (retention 0.850) | B:0.8674 | ms/step A:3.19 B:3.45
+[fwlr_adam_live_abs_k10_s1] A:0.9550 -> A after B:0.6628 (retention 0.694) | B:0.8455 | ms/step A:6.93 B:6.81
+ALL RUNS DONE

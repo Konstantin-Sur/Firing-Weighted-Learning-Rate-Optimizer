@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use FwLR, please cite it using this metadata."
+title: "FwLR: Firing-weighted Learning Rate"
+authors:
+  - family-names: Surmin
+    given-names: Konstantin
+version: "1.0.0"
+date-released: "2026-12-03"
+license: MIT
+keywords:
+  - continual-learning
+  - catastrophic-forgetting
+  - pytorch
+  - optimizer
+  - learning-rate
+abstract: "A drop-in PyTorch optimizer that fights catastrophic forgetting by scaling every weight's learning rate individually according to how much that weight has fired in the past. Backpropagation is untouched; a per-weight firing-momentum state modulates only the step size. Works on SGD+momentum and on Adam."
