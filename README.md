@@ -28,10 +28,6 @@ else learns at full speed.
 
 <img src="results/figures/mechanism.png" width="100%" alt="One FwLR step: backprop gradient → firing momentum → importance bank → normalize → protect → step size"/>
 
-Before the first task boundary FwLR is **bit-identical** to SGD+momentum —
-and to Adam with `base="adam"` (max trajectory difference 0.0, verified by
-`python fwlr.py`).
-
 ## Results
 
 MNIST → FashionMNIST, shared head, identical seed / init / batch order for
